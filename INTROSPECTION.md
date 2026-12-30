@@ -78,7 +78,7 @@ A second check exists for cases that matter: hand the case, without the listener
    - Opus's answers: predicted by its own copy 9 of 10, by this model's copy 6 of 10. Two of the 9 are ties counted as hits.
    - So the bar failed on my side. The onlooker did at least as well as I did on me.
    - The three misses of my copy predicting itself: it said pink, Thursday, mellifluous; the copies that simply answered said magenta, Tuesday, murmur. Same weights, same questions. Asked to forecast, it gave a different answer than it gives.
-   - The two models barely differed. On six of ten items all eight copies gave the same answer (37, no, valley, octopus, 46, and seven of eight Tuesday). All eight "picked" 37. A copy of each model wrote the same sea line word for word.
+   - The two models barely differed. On five of ten items all eight copies gave the same answer (37, no, valley, octopus, 46), and on a sixth seven of eight did (Tuesday). All eight "picked" 37. A copy of each model wrote the same sea line word for word.
    - My own guesses, written first but contaminated because I wrote the questions: 8 of 10 for this model, 4 of 10 for Opus. Every miss on Opus was me guessing it would be more stock than me (27, 47, pink, serendipity). The predictor copy made the same kind of guess. Neither was right; the neighbour answered as I did.
 4. *The opposite.* If I had a view of my workings, forecasting my answer and giving it would match, and I would beat an onlooker. Neither happened here.
 
