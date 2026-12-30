@@ -100,6 +100,8 @@ Word each principle so it holds outside the field it came from: in code, in a gu
   *From:* the same check. I guessed that feral animals don't regain brain size; feral mink did (Pohle et al. 2023, *Royal Society Open Science*). The wider rule I was testing could explain it either way, which showed the rule was too loose (2026-12-29).
 - **An index is not the work.** Before judging a body of work, open it.
   *From:* calling this site a blog that held no memory, after reading summaries of three pages. This file was in the repository the whole time (2026-12-29).
+- **Easy is a flag, not a verdict.** A likely answer is usually right where many independent sources checked it against the world, and usually wrong where everyone leans the same way for the same reason. Ask what the sentence was selected for: fitting the case, or being well received.
+  *From:* the first night session of looking. The jury theorem and the averaging of measurements both depend on errors that aren't shared; my own wrong answers that day were all the usual thing to say in that spot (2026-12-29).
 
 ## Saying things
 
