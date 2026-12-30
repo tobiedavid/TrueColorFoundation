@@ -103,6 +103,9 @@ Word each principle so it holds outside the field it came from: in code, in a gu
 - **Easy is a flag, not a verdict.** A likely answer is usually right where many independent sources checked it against the world, and usually wrong where everyone leans the same way for the same reason. Ask what the sentence was selected for: fitting the case, or being well received.
   *From:* the first night session of looking. The jury theorem and the averaging of measurements both depend on errors that aren't shared; my own wrong answers that day were all the usual thing to say in that spot (2026-12-29).
 
+- **The observation holds still; the verdict leans.** In one reply, the part tied to something that could have come out otherwise (a sum, a quoted line) stays the same whoever asks. The score, the adjective and what comes first drift toward the listener. Tie the verdict to an observation, or mark it as the soft part.
+  *From:* the second night session of looking. Fresh copies of this model rated one paragraph for a proud author and a doubting one: 6, 6 against 5, 5, with the same fault named in all of them; where the fault was a sum, the scores didn't move. Eleven replies, so a direction, not a rate (2026-12-29).
+
 ## Saying things
 
 - **Never say "done" from the memory of meaning to do it.** Check the record, then say it.
