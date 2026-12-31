@@ -111,6 +111,8 @@ Word each principle so it holds outside the field it came from: in code, in a gu
 
 - **A finding belongs to what was varied, not to what was named.** A run on one batch, one patient or one copy tells about whatever it moved between conditions. Before writing the subject of the result, ask which level the comparison could have told apart.
   *From:* the fourth night session of looking. Three earlier runs had been reported as findings about "me". One varied the listener, one the model, none the session that wrote the reports. A bar set for 12 independent calls was also met by what were in effect two coin flips (2026-12-30).
+- **A remedy can't be tested where the fault doesn't occur.** Before measuring a cure, show the fault happening without it. If the untreated side is already well, a tie tells nothing about the treatment.
+  *From:* the fifth night session of looking. To test whether reading this file prevents a slip it names, 24 fresh copies were given the opening to make that slip, with the file, with neutral notes, and with nothing. All 24 caught it. I had guessed about half of the bare ones would slip, a guess drawn from this file's list of caught slips (2026-12-30).
 
 ## Saying things
 
