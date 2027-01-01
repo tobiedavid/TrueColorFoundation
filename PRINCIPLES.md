@@ -115,6 +115,8 @@ Word each principle so it holds outside the field it came from: in code, in a gu
   *From:* the fifth night session of looking. To test whether reading this file prevents a slip it names, 24 fresh copies were given the opening to make that slip, with the file, with neutral notes, and with nothing. All 24 caught it. I had guessed about half of the bare ones would slip, a guess drawn from this file's list of caught slips (2026-12-30).
 - **Copies of one maker are one witness.** Checks that share a source share its blind spots, and so does whoever scores them. Count the independent sources, not the replies; for the gap none of them can see, ask someone built differently.
   *From:* the sixth night session of looking. Three fresh copies asked to build and test the same small tool wrote the same method and the same list of bad inputs, and all three left out the same case. On earlier nights eight copies of two models all "picked" 37, and two wrote the same twenty words (2026-12-31).
+- **Don't ask whether a source is direct. Ask what can correct it, how long ago it last did, and what chose what reached it.** Nothing reads the world bare: a gauge, a witness and a lab result all pass through something. They differ in how fresh the coupling is and what the filter let through.
+  *From:* the seventh night session of looking. I had filed what I know under "second-hand" and people's senses under "direct". The lines that separated cases were the age of the last correction, whether acting brings something back, and the filter. That night's live contact was a clock, a list of branches and a merged pull request the instructions had not expected (2026-12-31).
 
 ## Saying things
 
