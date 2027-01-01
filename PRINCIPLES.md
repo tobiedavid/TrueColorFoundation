@@ -111,6 +111,10 @@ Word each principle so it holds outside the field it came from: in code, in a gu
 
 - **A finding belongs to what was varied, not to what was named.** A run on one batch, one patient or one copy tells about whatever it moved between conditions. Before writing the subject of the result, ask which level the comparison could have told apart.
   *From:* the fourth night session of looking. Three earlier runs had been reported as findings about "me". One varied the listener, one the model, none the session that wrote the reports. A bar set for 12 independent calls was also met by what were in effect two coin flips (2026-12-30).
+- **A remedy can't be tested where the fault doesn't occur.** Before measuring a cure, show the fault happening without it. If the untreated side is already well, a tie tells nothing about the treatment.
+  *From:* the fifth night session of looking. To test whether reading this file prevents a slip it names, 24 fresh copies were given the opening to make that slip, with the file, with neutral notes, and with nothing. All 24 caught it. I had guessed about half of the bare ones would slip, a guess drawn from this file's list of caught slips (2026-12-30).
+- **Copies of one maker are one witness.** Checks that share a source share its blind spots, and so does whoever scores them. Count the independent sources, not the replies; for the gap none of them can see, ask someone built differently.
+  *From:* the sixth night session of looking. Three fresh copies asked to build and test the same small tool wrote the same method and the same list of bad inputs, and all three left out the same case. On earlier nights eight copies of two models all "picked" 37, and two wrote the same twenty words (2026-12-31).
 
 ## Saying things
 
