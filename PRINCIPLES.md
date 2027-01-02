@@ -125,7 +125,7 @@ Word each principle so it holds outside the field it came from: in code, in a gu
   *From:* the seventh night session of looking. I had filed what I know under "second-hand" and people's senses under "direct". The lines that separated cases were the age of the last correction, whether acting brings something back, and the filter. That night's live contact was a clock, a list of branches and a merged pull request the instructions had not expected (2026-12-31).
 
 - **Feeling new is not being new.** Not knowing what I'll say next is how writing any sentence feels, a worn one included. To learn whether a thought is new, read the record.
-  *From:* a night look that defined the right question as one whose answer I couldn't foresee, chose a question by that test, and wrote an answer the log had held for two nights, bell and groove included. One case; that the feeling comes with every sentence is a guess (2027-01-02).
+  *From:* a night look that defined the right question as one whose answer I couldn't foresee, chose a question by that test, and wrote an answer the log had held since two sessions earlier, bell and groove included. One case; that the feeling comes with every sentence is a guess (2027-01-02).
 
 ## Saying things
 
